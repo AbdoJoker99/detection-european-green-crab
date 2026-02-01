@@ -1,0 +1,13 @@
+names:
+- European green crab
+- green european crab
+nc: 2
+roboflow:
+  license: Public Domain
+  project: mate-rov-2026-european-green-crab-computer-vision-model-vkrz4-s3u0y-mgyeg-jmvuo
+  url: https://universe.roboflow.com/rov-burner-8/mate-rov-2026-european-green-crab-computer-vision-model-vkrz4-s3u0y-mgyeg-jmvuo/dataset/1
+  version: 1
+  workspace: rov-burner-8
+test: test/images
+train: train/images
+val: valid/images
